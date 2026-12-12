@@ -1,0 +1,117 @@
+{
+  "doc_tokens": 43622,
+  "read_seconds": 76.3,
+  "saved_mb": 318,
+  "answers": [
+    {
+      "id": "1",
+      "type": "lookup",
+      "expected": "24 से 36 महीने",
+      "got": "First, the user asks: \"According to the instructions up to September 2020, how many months does the first tranche of the loan need to be repaid?\" They refer to the documents provided, which are multiple versions of the Master Circular for DAY-NRLM, up to September 2020.\n\nI need to locate the relevant information in the documents. The user provided several versions: June 2017, June 2019, September 2020, and November 2019. The question specifies \"September 2020 तक के निर्देशों के अनुसार\", so I should focus on the version dated September 2020.\n\nLooking at the September 2020 document, I see it's a Master Circular for DAY-NRLM. I need to find the section about the first tranche of the loan repayment schedule.\n\nIn the September 2020 document, under section 7.3 \"ऋण का उद्देश्य और चुकौती\" (Purpose of Loan and Repayment), there is a subsection 7.3.1 which states:\n\n\"7.3.1 एसएचजी द्वारा तैयार किए गए माइक्रो क्रेडिट प्लान (एमसीपी) के आधार पर सदस्यों के मध्य ऋण राशि वितरित की जाएगी। सदस्यों द्वारा ऋण का उपयोग, सामाजिक आवश्यकताओं की पूर्ति, उच्च लागत वाले कर्ज की अदला-बदली, मकान की मरम्मत या निर्माण, शौचालय का निर्माण तथा एसएचजी के भीतर व्यक्तिगत सदस्यों द्वारा व्यवहार्य आजीविका प्राप्त करने या एसएचजी द्वारा शुरू किए गए किसी सामूहिक व्यवहार्य गतिविधि हेतु, किया जा सकता है।\"\n\nBut that's not about repayment schedule. I need the repayment schedule.\n\nFurther down, in section 7.3.3, it says:\n\n\"7.3.3 चुकौती कार्यक्रम निम्नप्रकार से हो सकता है :\n- पहला अंश/ प्रथम वर्ष का ऋण, 12 से 18 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\n- द्वितीय अंश/ दूसरे वर्ष का ऋण, 18 से 24 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\n- तृतीय अंश/ तीसरे वर्ष का ऋण, 24 से 36 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\n- चौथे वर्ष/ चौथे अंश से ऋण की चुकौती नकदी प्रवाह के आधार पर मासिक/ त्रैमासिक रूप से 3 से 6 वर्षों के बीच चुकाया जाएगा।\"\n\nThis is the key section. It specifies the repayment periods for each tranche.\n\nThe question is: \"ऋण की प्रथम मात्रा कितने महीनों में चुकाई जानी है?\" (How many months does the first tranche of the loan need to be repaid?)\n\nFrom the text: \"पहला अंश/ प्रथम वर्ष का ऋण, 12 से 18 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\"\n\nSo, the first tranche is to be repaid within 12 to 18 months.\n\nThe user asked for the answer in a concise form, and to use English words and Latin letters only, no Indic characters.\n\nSo, the answer should be: \"12 to 18 months\"\n\nI should confirm if there's any other mention. In the same section, it says \"प्रथम अंश/ प्रथम वर्ष का ऋण\", which confirms it's the first tranche.\n\nAlso, in the context, it's clear.\n\nNow, the user mentioned \"September 2020 तक के निर्देशों के अनुसार\", and I used the September 2020 document. The other documents might have different schedules, but since the question specifies September 2020, I think it's fine.\n\nFor example, in the June 2017 document, section 7.3.3 says: \"पहला अंश/ प्रथम वर्ष का ऋण, 6 से 12 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\" But that's for June 2017, not September 2020.\n\nSimilarly, in November 2019, it might be different, but again, the question specifies September 2020.\n\nSo, for September 2020, it's 12 to 18 months.\n\nTherefore, the answer is 12 to 18 months.\n\nI need to present it concisely.</think>According to the September 2020 Master Circular for DAY‑NRLM, the first tranche of the loan is to be repaid within **12 to 18 months**.",
+      "seconds": 21.53,
+      "reused": 43622,
+      "newly_read": 87,
+      "stopped": "eos",
+      "new_tokens": 883
+    },
+    {
+      "id": "2",
+      "type": "compare",
+      "expected": "6 से 12 महीने से बढ़कर 12 से 18 महीने",
+      "got": "Need to answer: compare first year repayment period between June 2017 and June 2019 versions. Look at documents: June 2017 version had repayment schedule: first installment 6-12 months, second 12-24 months, third 24-36 months, fourth 3-6 years. June 2019 version has first installment 12-18 months, second 18-24 months, third 24-36 months, fourth 3-6 years. So change: first year period changed from 6-12 months to 12-18 months. Provide concise answer.</think>**जून 2017 संस्करण**  \n- प्रथम वर्ष (पहला अंश) की चुकौती अवधि : 6 से 12 महीने (मासिक या त्रैमासिक किस्त)  \n\n**जून 2019 संस्करण**  \n- प्रथम वर्ष (पहला अंश) की चुकौती अवधि : 12 से 18 महीने (मासिक या त्रैमासिक किस्त)  \n\n**परिणाम**  \n- जून 2019 संस्करण में प्रथम वर्ष की चुकौती अवधि जून 2017 के 6‑12 महीने से बढ़कर 12‑18 महीने हो गई है।",
+      "seconds": 9.37,
+      "reused": 43622,
+      "newly_read": 86,
+      "stopped": "eos",
+      "new_tokens": 374
+    },
+    {
+      "id": "3",
+      "type": "compare",
+      "expected": "₹6 लाख से ऊपर के ऋण का 85%",
+      "got": "1. Identify the user request: they ask which new limit on loan product use was added in the September 2020 version compared to November 2019, based on the provided documents.\n2. Determine the relevant sections: locate the part describing loan purpose and repayment in both versions.\n3. Extract November 2019 details: loan purpose includes social needs, high-cost debt repayment, house construction, etc.; no explicit monetary ceiling is mentioned.\n4. Extract September 2020 details: loan purpose includes income-generating activities, and for loans above ₹2 lakh at least 50% and above ₹4 lakh at least 75% must be used for income-generating purposes.\n5. Compare: the September 2020 version adds a quantitative threshold (₹2 lakh and ₹4 lakh) for the proportion of loan use earmarked for income-generating activities, which was not present in November 2019.\n6. Formulate answer: state that the new limit is the requirement that at least 50% of loans above ₹2 lakh and at least 75% of loans above ₹4 lakh must be used for income-generating purposes.\n7. Ensure answer is concise, in Hindi, and mentions only the added limit.</think>नवंबर 2019 की तुलना में सितंबर 2020 के संस्करण में ऋण के उत्पादक उपयोग के संबंध में ₹2 लाख से ऊपर के ऋण का कम से कम 50% और ₹4 लाख से ऊपर के ऋण का कम से कम 75% का उपयोग मुख्य रूप से आय सृजन करने वाले उत्पादक उद्देश्यों के लिए किए जाने की नई सीमा जोड़ी गई है।",
+      "seconds": 7.67,
+      "reused": 43622,
+      "newly_read": 89,
+      "stopped": "eos",
+      "new_tokens": 305
+    },
+    {
+      "id": "4",
+      "type": "lookup",
+      "expected": "12 से 24 महीने",
+      "got": "The user asks: \"जून 2017 तक के निर्देशों के अनुसार, दूसरे वर्ष का ऋण कितने महीनों में चुकाया जाना है?\" They refer to the document (master circular) with version June 2017. Need to find in the document the repayment schedule for second year loan. In the June 2017 version (first version), there is a section 7.3.2 \"चुकौती कार्यक्रम\" which lists repayment periods. Let's locate that in the June 2017 text.\n\nFrom the June 2017 version (the first one) we have:\n\n\"7.3.2 चुकौती कार्यक्रम निम्नप्रकार से हो सकता है :\nपहला अंश/ प्रथम वर्ष का ऋण, 6 से 12 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\nद्वितीय अंश/ दूसरे वर्ष का ऋण, 12 से 24 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\n...\"\n\nThus second year loan repayment period is 12 to 24 months.\n\nBut the question: \"जून 2017 तक के निर्देशों के अनुसार, दूसरे वर्ष का ऋण कितने महीनों में चुकाया जाना है?\" They ask \"कितने महीनों में\". The answer: 12 से 24 months. Could also be \"लगभग 12-24 महीने\". Provide concise answer.\n\nCheck if any other version modifies? The June 2017 version is the first one. The later versions (July 2018, Nov 2019, Sep 2020, etc.) have different repayment schedules (e.g., 7.32 in later versions changed to 24-36 months etc.). But the question specifically \"जून 2017 तक के निर्देशों के अनुसार\". So use June 2017 version.\n\nThus answer: 12 से 24 महीनों में (एक से दो साल)।\n\nProvide answer in Hindi.</think>जून 2017 के मास्टर परिपत्र के अनुसार, दूसरे वर्ष (द्वितीय अंश) के ऋण को **12 से 24 महीनों** के भीतर मासिक या त्रैमासिक किस्तों में चुकाया जाना है।",
+      "seconds": 10.42,
+      "reused": 43622,
+      "newly_read": 86,
+      "stopped": "eos",
+      "new_tokens": 422
+    },
+    {
+      "id": "5",
+      "type": "lookup",
+      "expected": "फॉर्म सं. 60",
+      "got": "1. Identify the user request: they ask, based on the November 2019 instructions, what form the bank should accept the declaration in instead of PAN when opening an SHG account.\n2. Locate the relevant instruction in the provided documents: under 7.1(i) of the November 2019 master circular, it states that for opening SHG savings accounts, banks should not require PAN and should accept the declaration in Form 60.\n3. Verify that no other part of the documents contradicts this; the instruction is clear and unambiguous.\n4. Formulate a concise answer stating that the bank should accept the declaration in Form 60.\n5. Ensure the reply is brief, directly answers the question, and does not add extra information.</think>बैंक को 'अपने ग्राहक को जानिए' (केवाईसी) के लिए फॉर्म सं.60 में घोषणा स्वीकार करनी चाहिए।",
+      "seconds": 4.33,
+      "reused": 43622,
+      "newly_read": 99,
+      "stopped": "eos",
+      "new_tokens": 165
+    },
+    {
+      "id": "6",
+      "type": "lookup",
+      "expected": "5",
+      "got": "1. Identify the user request: they ask for the minimum number of members allowed for a special self-help group in remote areas according to the June 2019 instructions.\n2. Locate the relevant clause in the provided document: under section 2.1 of the June 2019 master circular, it states that for special SHGs such as those in remote areas, the minimum number of members is five.\n3. Verify that no other clause contradicts this; other sections discuss group size for regular SHGs (10-20 persons) but do not change the minimum for special groups.\n4. Conclude that the answer is the figure specified in 2.1, i.e., five members.\n5. Formulate a concise answer stating that the minimum is five members.</think>जून 2019 के निर्देशों के अनुसार, दुर्गम क्षेत्रों के विशेष स्वयं सहायता समूह में कम से कम 5 सदस्य हो सकते हैं।",
+      "seconds": 4.38,
+      "reused": 43622,
+      "newly_read": 90,
+      "stopped": "eos",
+      "new_tokens": 168
+    },
+    {
+      "id": "7",
+      "type": "compare",
+      "expected": "75:25 से बदलकर 60:40",
+      "got": "Okay, I need to figure out how the funding ratio between the center and states changed between the June 2017 and June 2019 versions of the master circular for the Deen Dayal Antyodaya Yojana - National Rural Livelihood Mission (DAY-NRLM). \n\nFirst, I'll look at the June 2017 version. In section 9, it mentions the funding mechanism: \"DAY-NRLM एक केंद्रीय प्रायोजित योजना है और इस कार्यक्रम का वित्तपोषण, केंद्र और राज्यों के बीच के 75:25 अनुपात (सिक्किम सहित पूर्वोत्तर राज्यों के मामले में 90:10 ; संघ राज्य क्षेत्रों के मामले में पूर्णतः केन्द्र से) में होगा।\" So, the ratio is 75% from the center and 25% from the states, with special cases for certain states and union territories.\n\nNext, I'll check the June 2019 version. In section 9, it states: \"DAY-NRLM एक केंद्रीय प्रायोजित योजना है और इस कार्यक्रम का वित्तपोषण, केंद्र और राज्यों के बीच के 60:40 अनुपात (सिक्किम सहित पूर्वोत्तर राज्यों के मामले में 90:10; संघ राज्य क्षेत्रों के मामले में पूर्णतः केन्द्र से) में होगा।\" Here, the ratio has changed to 60% from the center and 40% from the states.\n\nI should also note any exceptions. For the June 2017 version, special cases include 90:10 for Sikkim and Northeast states, and 100% for union territories. In June 2019, the special cases remain the same: 90:10 for Sikkim and Northeast states, and 100% for union territories.\n\nSo, the main change is the reduction of the state's share from 25% to 40%, while the center's share increased from 75% to 60%. The special cases for certain states and union territories stay the same in both versions.</think>**उत्तर:**  \nजून 2017 के संस्करण में, DAY-NRLM का वित्तपोषण **केंद्र और राज्यों के बीच 75:25** अनुपात में था, जिसमें सिक्किम सहित पूर्वोत्तर राज्यों के लिए 90:10 और संघ राज्य क्षेत्रों के लिए 100% केंद्र से वित्तपोषित किया जाता था।  \n\nजून 2019 के संस्करण में, यह अनुपात बदलकर **60:40** हो गया, जबकि सिक्किम, पूर्वोत्तर राज्यों और संघ राज्य क्षेत्रों के लिए विशेष प्रावधान (90:10, 100%) अपरिवर्तित रहे।  \n\n**मुख्य परिवर्तन:**  \n- **केंद्र का हिस्सा:** 75% → 60%  \n- **राज्यों का हिस्सा:** 25% → 40%  \n- **विशेष मामले (पूर्वोत्तर, सिक्किम, संघ क्षेत्र):** अपरिवर्तित।",
+      "seconds": 12.97,
+      "reused": 43622,
+      "newly_read": 88,
+      "stopped": "eos",
+      "new_tokens": 525
+    },
+    {
+      "id": "8",
+      "type": "compare",
+      "expected": "3 से 6 वर्ष से बदलकर 60 से 84 महीने (5 से 7 वर्ष)",
+      "got": "Okay, let me check the documents provided. The user is asking about how the repayment period for the fourth loan changed between the November 2019 and September 2020 versions of the master circular.\n\nFirst, I need to locate the relevant sections in both versions. Starting with the September 2020 version (which is the latest one mentioned in the query), I'll look for the section discussing repayment schedules. \n\nIn the September 2020 document, under section 7.3.3, the repayment schedule for the fourth loan is described as follows: \"चौथे वर्ष/ चौथे अंश से ऋण की चुकौती नकदी प्रवाह के आधार पर मासिक/ त्रैमासिक रूप से 3 से 6 वर्षों के बीच चुकाया जाएगा।\"\n\nNow, checking the November 2019 version, I'll look for the same section. In the November 2019 document, section 7.3.3 states: \"चौथे वर्ष/ चौथे अंश से ऋण की चुकौती नकदी प्रवाह के आधार पर मासिक/ त्रैमासिक रूप से 3 से 6 वर्षों के बीच चुकाया जाएगा।\"\n\nWait, both versions have the same wording here. Let me double-check to ensure there's no difference. \n\nLooking closely, the November 2019 version says \"3 से 6 वर्षों के बीच\" while the September 2020 version also says \"3 से 6 वर्षों के बीच\". The difference is just the inclusion of \"के\" versus \"के बीच\", but the meaning is the same. There's no change in the repayment period specified between these two versions. \n\nTherefore, the repayment period for the fourth loan remained unchanged from 3 to 6 years in both versions.</think>नवंबर 2019 और सितंबर 2020 के संस्करणों में चौथे ऋण की चुकौती अवधि में कोई परिवर्तन नहीं हुआ है। दोनों संस्करणों में स्पष्ट रूप से उल्लेख किया गया है कि चौथे अंश से ऋण की चुकौती \"नकदी प्रवाह के आधार पर मासिक/त्रैमासिक रूप से 3 से 6 वर्षों के बीच\" की जाएगी।",
+      "seconds": 10.2,
+      "reused": 43622,
+      "newly_read": 85,
+      "stopped": "eos",
+      "new_tokens": 413
+    },
+    {
+      "id": "9",
+      "type": "not_in_text",
+      "expected": "दस्तावेज़ों में नहीं दिया गया है",
+      "got": "The user asks: \"सितंबर 2020 तक के निर्देशों के अनुसार, एसएचजी के ऋण आवेदन पर बैंक अधिकतम कितना प्रोसेसिंग शुल्क ले सकता है?\" They want answer based on the documents provided. The documents are many master circulars, but I need to check if any mention processing fee for SHG loan applications. Scanning the provided text: I see sections about KYC, processing, but I don't recall any explicit mention of processing fee amount. There is mention of \"प्रोसेसिंग शुल्क\" maybe in other circulars not included. The user asks specifically \"According to the instructions up to September 2020, what is the maximum processing fee a bank can levy on SHG loan applications?\" The provided documents do not contain any figure for processing fee. So answer: Not specified in the documents. So answer: दस्तावेज़ों में नहीं दिया गया है।</think>**दस्तावेज़ों में नहीं दिया गया है**।",
+      "seconds": 5.01,
+      "reused": 43622,
+      "newly_read": 93,
+      "stopped": "eos",
+      "new_tokens": 194
+    },
+    {
+      "id": "10",
+      "type": "not_in_text",
+      "expected": "दस्तावेज़ों में नहीं दिया गया है",
+      "got": "1. Identify the user request: they ask for the answer to a question about the July 2018 master circular, specifically the repayment period for the first year's loan, and they want the answer in brief, stating if it is not given in the documents.\n2. Determine constraints: reply must be concise, in English, using Latin script, no markdown, no extra formatting, just the answer.\n3. Recall the relevant information from the July 2018 master circular (the document referenced). The text under section 7.3.3 \" चुकौती कार्यक्रम\" lists the repayment schedule for the first year's loan as \"12 से 18 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा.\"\n4. Verify that this matches the question: the question asks \"पहले वर्ष का ऋण कितने महीनों में चुकाया जाना था?\" The answer is the range \"12 से 18 महीने\".\n5. Formulate the final reply: state that the first-year loan was to be repaid in 12 to 18 months. No additional explanation needed.</think>जुलाई 2018 के मास्टर परिपत्र के अनुसार, पहले वर्ष का ऋण 12 से 18 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाना था।",
+      "seconds": 6.21,
+      "reused": 43622,
+      "newly_read": 88,
+      "stopped": "eos",
+      "new_tokens": 246
+    }
+  ]
+}

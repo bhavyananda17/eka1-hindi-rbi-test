@@ -1,0 +1,227 @@
+{
+  "doc_tokens": 43622,
+  "read_seconds": 80.0,
+  "saved_mb": 318,
+  "answers": [
+    {
+      "id": "11",
+      "type": "lookup",
+      "expected": "75%",
+      "got": "1. Identify the user request: they ask, based on the September 2020 rules, what percentage of a loan exceeding ₹4 lakh must be used for income-generating activities.\n2. Locate the relevant rule in the provided document: under section 7.3.2 (loan purpose and repayment) the text states that for loans above ₹2 lakh, at least 50 % must be used for income-generating purposes; for loans above ₹4 lakh, at least 75 % must be used.\n3. Verify that the question matches this rule: the loan amount condition (greater than ₹4 lakh) aligns with the second clause, and the required percentage is explicitly 75 %.\n4. Formulate a concise answer stating the required percentage (75 %) and reference the rule (7.3.2).\n5. Ensure the reply is brief, in Hindi transliteration using Latin script, and does not add any extra information.</think>दस्तावेज़ों में नहीं दिया गया है।",
+      "seconds": 4.88,
+      "reused": 43622,
+      "newly_read": 100,
+      "stopped": "eos",
+      "new_tokens": 187
+    },
+    {
+      "id": "12",
+      "type": "lookup",
+      "expected": "6 से 12 महीने",
+      "got": "Need to answer: According to June 2017 rules, how many months to repay first year loan? Look at June 2017 master circular. In June 2017 version, section 7.2.2 loan amount etc. It mentions first year loan repayment period: \"पहला अंश/ प्रथम वर्ष का ऋण, 6 से 12 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\" That's from June 2017. So answer: 6 से 12 months.</think>जून 2017 के मास्टर परिपत्र के अनुसार, प्रथम वर्ष (पहला अंश) के ऋण को **6 से 12 महीनों** के भीतर मासिक या त्रैमासिक किस्तों में लौटाना होता है।",
+      "seconds": 4.22,
+      "reused": 43622,
+      "newly_read": 91,
+      "stopped": "eos",
+      "new_tokens": 162
+    },
+    {
+      "id": "13",
+      "type": "lookup",
+      "expected": "18 से 24 महीने",
+      "got": "The user asks: \"जून 2019 के नियमों के हिसाब से, समूह को दूसरे साल का लोन कितने महीनों में लौटाना होता था?\" They refer to June 2019 rules. In the provided documents, there is a \"जून 2019\" version of the master circular. Need to find the rule about repayment of second year loan (i.e., second year loan repayment period). Look for clause about repayment schedule for second year loan.\n\nIn the June 2019 version, under section 7.3 \"ऋण का उद्देश्य और चुकौती\", there is a sub-section 7.2.2? Actually 7.3 includes 7.2.2? Let's scroll: In June 2019 version, section 7.3 includes:\n\n\"7.3.2 एसएचजी सदस्यों की आजीविका को बढ़ाने की दृष्टि से ऋण के उपयोग को सुगम बनाने हेतु, यह सूचित किया जाता है कि ₹2 लाख से ऊपर के ऋण का कम से कम 50% और ₹4 लाख से ऊपर के ऋण का 75% का उपयोग मुख्य रूप से आय सृजन करने वाले उत्पादक उद्देश्यों के लिए किए जाएंगे। एसएचजी द्वारा तैयार माइक्रो क्रेडिट प्लान (एमसीपी) ऋण के उद्देश्य और उपयोग को निर्धारित करने के लिए आधार तैयार करेगा।\"\n\nBut the repayment schedule for second year loan is in 7.2.2? Actually 7.2.2 is about loan amount. The repayment schedule for second year loan is in 7.2.2? Let's find: In June 2019 version, section 7.2 \"उधार संबंधी मानदंड\" includes 7.2.2 \"ऋण राशि\". Then 7.2.3 \"ऋण का उद्देश्य और चुकौती\". Under 7.2.3 there is bullet \"7.3.2 एसएचजी सदस्यों की आजीविका...\". Then 7.3.3 \"चुकौती कार्यक्रम निम्नप्रकार से हो सकता है :\". Under 7.3.3 bullet \"द्वितीय अंश/ दूसरे वर्ष का ऋण, 18 से 24 महीनों में मासिक / त्रैमासिक किस्त में चुकाया जाएगा।\"\n\nThus the second year loan repayment period is 18 to 24 months. The question: \"समूह को दूसरे साल का लोन कितने महीनों में लौटाना होता था?\" Answer: 18 से 24 months.\n\nThus answer: 18-24 months.\n\nProvide concise answer.</think>जून 2019 के नियमों के अनुसार, दूसरे वर्ष (द्वितीय अंश) के ऋण को **18 से 24 महीनों** के भीतर मासिक या त्रैमासिक किस्तों में लौटाना होता था।",
+      "seconds": 13.22,
+      "reused": 43622,
+      "newly_read": 91,
+      "stopped": "eos",
+      "new_tokens": 538
+    },
+    {
+      "id": "14",
+      "type": "lookup",
+      "expected": "10 लाख रुपये तक",
+      "got": "The user asks: \"नवंबर 2019 के नियमों में, समूह को कितने रुपये तक का लोन बिना गिरवी रखे मिल सकता था?\" They refer to the November 2019 rules (the version: November 2019). Need to find from the provided documents (the master circulars) the loan amount without collateral. In the November 2019 version, there is a section \"7.4 जमानत एवं मार्जिन :\" which says: \"एसएचजी को 10 लाख रुपए तक की सीमा हेतु न कोई कोलेटरल और न कोई मार्जिन लगाया जाएगा।\" So the loan amount without collateral is up to ₹10,00,000. Also earlier in 7.5.2 \"ऋण राशि : ... विभिन्न सुविधाओं के अंतर्गत क्रेडिट की राशि निम्नानुसार होनी चाहिए ...\" but the collateral clause is clear. So answer: ₹10 लाख. Provide concise answer.</think>नवंबर 2019 के नियमों के अनुसार, स्वयं सहायता समूह (एसएचजी) को **₹10 लाख** तक का ऋण बिना किसी गिरवी (कोलेटरल) के दिया जा सकता है।",
+      "seconds": 5.68,
+      "reused": 43622,
+      "newly_read": 87,
+      "stopped": "eos",
+      "new_tokens": 223
+    },
+    {
+      "id": "15",
+      "type": "lookup",
+      "expected": "4 प्रतिशत",
+      "got": "The user asks: \"सितंबर 2020 के नियमों के हिसाब से, चुने हुए 250 जिलों में समय पर लोन चुकाने वाले महिला समूह को असल में कितने प्रतिशत ब्याज पड़ता है?\" They want the actual interest rate (percentage) that women groups pay on loans in the selected 250 districts, according to September 2020 rules.\n\nWe need to look at the September 2020 document (version: जून 2019? Actually version: जून 2019? The user says \"सितंबर 2020 के नियमों के हिसाब से\". The document version is \"जून 2019\" but they refer to September 2020 rules. In the September 2020 document (the one dated 01 जुलाई 2019? Actually the master circular dated 01 जुलाई 2019? The user says \"सितंबर 2020 के नियमों के हिसाब से\". The relevant part is the interest subvention details.\n\nIn the September 2020 document (the one dated 01 जुलाई 2019? Actually the version is \"जून 2019\" but they refer to September 2020. The relevant clause is about interest subvention: For loans up to ₹3,00,000, the interest subvention is 7% on the rate, and if repaid promptly, an additional 3% subvention, making effective rate 4%. So the effective interest rate for prompt repayment is 4%.\n\nThus the answer: 4% effective interest rate.\n\nWe need to answer in Hindi, concise.</think>**4 % प्रभावी ब्याज दर**  \n(समय पर (त्वरित) चुकौती करने वाले महिला स्वयं सहायता समूहों के लिये 7 % की नियत दर पर 3 % अतिरिक्त सबवेंशन लागू होता है, जिससे कुल ब्याज दर 4 % रहती है।)",
+      "seconds": 8.65,
+      "reused": 43622,
+      "newly_read": 99,
+      "stopped": "eos",
+      "new_tokens": 347
+    },
+    {
+      "id": "16",
+      "type": "lookup",
+      "expected": "मूल निधि का 6 गुना या कम से कम ₹1 लाख, जो भी ज़्यादा हो",
+      "got": "Need to answer: In June 2017 rules (June 2017 version), how was first year loan limit determined for group? Look at June 2017 master circular. In section 2.1? Actually June 2017 version includes 2.1 about SHG size 10-20 etc. But loan limit first year? In June 2017 rules, first year loan limit is based on existing original fund? In June 2017 version, under \"परिक्रामी (रिवाल्विंग) फंड\" etc. But first year loan limit likely in section 7.2.2? Actually June 2017 version includes 7.2.2 loan amount: first year draw power = existing original fund 6 times or minimum ₹1 lakh, whichever higher. So answer that.</think>जून 2017 के मास्टर परिपत्र के धारा 7.2.2 (ऋण राशि) के अनुसार, पहले वर्ष के लिए समूह (स्वयं सहायता समूह) की लोन लिमिट निम्नलिखित तरीके से निर्धारित की जाती है —  \n\n**पहले वर्ष की ड्रॉ पावर = मौजूदा मूल निधि का 6 गुना या न्यूनतम ₹ 1 लाख, जो भी अधिक हो।**  \n\nयदि समूह के पास पहले से कोई परिक्रामी निधि या अन्य आधार राशि है, तो उसको भी इस गणना में शामिल किया जाता है। इस रूप में पहले वर्ष के लिए समूह को उपलब्ध ऋण राशि उपर्युक्त सूत्र के अनुसार निर्धारित की जाती है।",
+      "seconds": 13.23,
+      "reused": 43622,
+      "newly_read": 84,
+      "stopped": "eos",
+      "new_tokens": 539
+    },
+    {
+      "id": "17",
+      "type": "lookup",
+      "expected": "₹15,000",
+      "got": "1. Identify the user request: they ask, based on the June 2019 rules, what is the maximum amount a group can receive in the revolving fund (RF).\n2. Note the relevant document: the June 2019 master circular (version June 2019) contains the RF provision.\n3. Locate the RF clause in the June 2019 text: it states that for a good SHG, the RF is provided as a corpus of minimum ₹10,000 and maximum ₹15,000 per SHG.\n4. Verify that no other limits or conditions modify this ceiling in the June 2019 version; the later versions (Sept 2020, Nov 2019, etc.) do not change the RF ceiling.\n5. Conclude that the maximum RF amount is ₹15,000 per SHG.\n6. Formulate a concise answer stating the maximum amount is ₹15,000.</think>जून 2019 के नियमों के अनुसार, एक समूह को रिवॉल्विंग फंड में अधिकतम ₹15,000 मिल सकते थे।",
+      "seconds": 4.86,
+      "reused": 43622,
+      "newly_read": 97,
+      "stopped": "eos",
+      "new_tokens": 187
+    },
+    {
+      "id": "18",
+      "type": "lookup",
+      "expected": "एक महीने के भीतर",
+      "got": "Okay, let me check the document for the September 2020 version. The user is asking about the reporting timeline for banks to the Reserve Bank of India (RBI) after a quarter ends, specifically under the September 2020 rules.\n\nLooking through the sections, particularly under \"12.5 भारतीय रिज़र्व बैंक को रिपोर्टिंग\" in the September 2020 document, it states:\n\n\"12.5 भारतीय रिज़र्व बैंक को रिपोर्टिंग : बैंक डीएवाई - एनआरएलएम पर की गई प्रगति की राज्य-वार समेकित रिपोर्ट भारतीय रिज़र्व बैंक / नाबार्ड को तिमाही अंतराल पर प्रस्तुत करें। डेटा संबंधित तिमाही की समाप्ति से एक महीने के भीतर प्रस्तुत किया जा सकता है।\"\n\nSo, the answer should be that banks must submit their reports to the RBI within one month of the quarter ending.</think>सितंबर 2020 के नियमों के अनुसार, बैंकों को तिमाही समाप्ति के बाद भारतीय रिज़र्व बैंक (RBI) को रिपोर्ट **एक महीने के भीतर** प्रस्तुत करनी होती है।",
+      "seconds": 5.44,
+      "reused": 43622,
+      "newly_read": 96,
+      "stopped": "eos",
+      "new_tokens": 212
+    },
+    {
+      "id": "19",
+      "type": "lookup",
+      "expected": "केवल पदाधिकारियों (कार्यालय पदधारियों) का",
+      "got": "1. Identify the user request: they ask, based on the November 2019 rules, which persons' KYC was sufficient to open a group savings account.\n2. Note constraints: answer must be concise, in English, using Latin script, no markdown, no extra formatting.\n3. Locate the relevant rule in the November 2019 document: under 7.1.1, it states that for opening a savings account for a self-help group (SHG), only the office-bearers' KYC verification is sufficient.\n4. Verify no other conditions modify this: the rule explicitly says \"only office-bearers' 'Know Your Customer' (KYC) verification is sufficient\" and does not require additional KYC for members.\n5. Formulate answer: state that only the office-bearers' KYC was sufficient.\n6. Ensure answer is brief and directly addresses the question.</think>केवल कार्यालय पदधारियों का केवाईसी पर्याप्त था।",
+      "seconds": 4.69,
+      "reused": 43622,
+      "newly_read": 89,
+      "stopped": "eos",
+      "new_tokens": 181
+    },
+    {
+      "id": "20",
+      "type": "compare",
+      "expected": "12-24 महीने से 18-24 महीने",
+      "got": "Need to answer: compare second year loan repayment period between June 2017 and June 2019 rules. Look at documents: June 2017 master circular (first version) and June 2019 version. In June 2017 (first version) second year repayment schedule: from contract I? In June 2017 version, second year repayment: first a portion 6-12 months, second 12-24 months, third 24-36 months, fourth 3-6 years. In June 2019 version, second year repayment: first a portion 12-18 months, second 18-24 months, third 24-36 months, fourth 3-6 years. So change: first year repayment period reduced from 6-12 months to 12-18 months; second year period changed from 12-24 months to 18-24 months. Provide concise answer.</think>**जून 2017 के नियम**  \n- पहले वर्ष का ऋण 6‑12 महीनों में मासिक/त्रैमासिक किस्त में चुकाया जाता था।  \n- दूसरे वर्ष का ऋण 12‑24 महीनों में मासिक/त्रैमासिक किस्त में चुकाया जाता था।  \n\n**जून 2019 के नियम**  \n- पहले वर्ष का ऋण 12‑18 महीनों में मासिक/त्रैमासिक किस्त में चुकाया जाता था।  \n- दूसरे वर्ष का ऋण 18‑24 महीनों में मासिक/त्रैमासिक किस्त में चुकाया जाता था।  \n\n**परिणाम**  \n- पहले वर्ष का भुगतान अवधि 6‑12 महीने से बढ़कर 12‑18 महीने हो गई।  \n- दूसरे वर्ष का भुगतान अवधि 12‑24 महीने से बढ़कर 18‑24 महीने हो गई।  \n\nइस प्रकार, जून 2019 के नियमों में दूसरे वर्ष के ऋण लौटाने का समय पहले वर्ष की तुलना में लगभग 6‑12 महीने लंबा हो गया।",
+      "seconds": 16.94,
+      "reused": 43622,
+      "newly_read": 86,
+      "stopped": "eos",
+      "new_tokens": 699
+    },
+    {
+      "id": "21",
+      "type": "compare",
+      "expected": "18-24 महीने से 36-48 महीने",
+      "got": "Need to answer: compare second loan repayment period between Nov 2019 and Sep 2020 rules. Look at documents: Nov 2019 (master circular) includes repayment schedule: first a portion 12-18 months, second 18-24 months, third 24-36 months, fourth 3-6 years. Sep 2020 (master circular) includes repayment schedule: first 24-36 months, second 36-48 months, third 48-60 months, fourth 60-84 months. So second loan repayment period changed from 18-24 months to 36-48 months. Provide answer.</think>नवंबर 2019 के मास्टर परिपत्र में — पहले अंश (पहला वर्ष) के लिए 12‑18 महीने, दूसरे अंश के लिए 18‑24 महीने, तीसरे अंश के लिए 24‑36 महीने और चौथे अंश के लिए 3‑6 साल का समय‑निर्धारण था।  \n\nसितंबर 2020 के मास्टर परिपत्र में — पहले अंश के लिए 24‑36 महीने, दूसरे अंश के लिए 36‑48 महीने, तीसरे अंश के लिए 48‑60 महीने और चौथे अंश के लिए 6‑8 साल का समय‑निर्धारण रखा गया।  \n\n**परिणाम:** दूसरे लोन (दूसरे अंश) के भुगतान का समय नवंबर 2019 में 18‑24 महीने से बढ़कर सितंबर 2020 में 36‑48 महीने हो गया।",
+      "seconds": 13.65,
+      "reused": 43622,
+      "newly_read": 87,
+      "stopped": "eos",
+      "new_tokens": 560
+    },
+    {
+      "id": "22",
+      "type": "compare",
+      "expected": "24-36 महीने से 48-60 महीने",
+      "got": "1. Identify the user request: compare the repayment period for the third loan in the November 2019 and September 2020 versions of the master circular.\n2. Note constraints: answer must be concise, in English, using Latin script, no markdown, no extra formatting, just the factual difference.\n3. Recall the relevant clauses: In the November 2019 version, the third-year repayment schedule was \"24 to 36 months\" (monthly/quarterly installments). In the September 2020 version, the third-year repayment schedule was changed to \"48 to 60 months\" (monthly/quarterly installments).\n4. Verify that no other details are needed; only the time range for the third loan repayment is asked.\n5. Formulate the answer: state that the repayment period for the third loan was extended from 24-36 months in November 2019 to 48-60 months in September 2020.</think>नवंबर 2019 के नियमों में तीसरे वर्ष का ऋण चुकाने की अवधि 24-36 महीने थी, जबकि सितंबर 2020 के नियमों में इसकी अवधि 48-60 महीने कर दी गई है।",
+      "seconds": 5.36,
+      "reused": 43622,
+      "newly_read": 87,
+      "stopped": "eos",
+      "new_tokens": 211
+    },
+    {
+      "id": "23",
+      "type": "compare",
+      "expected": "6-12 महीने से 24-36 महीने",
+      "got": "Need to answer: compare first loan repayment period between June 2017 rules and September 2020 rules. Look at documents: June 2017 master circular (first version) includes loan repayment schedule? In June 2017 version, there is section 7.3.3 repayment schedule: first installment 6-12 months, second 12-24 months, third 24-36 months, fourth 3-6 years. In September 2020 version, repayment schedule changed: first installment 12-18 months, second 18-24 months, third 24-36 months, fourth 3-6 years. So first loan repayment period changed from 6-12 months to 12-18 months. Provide answer.</think>**जून 2017 के नियम**  \n- पहला अंश (पहला वर्ष) का ऋण भुगतान **6 से 12 महीनों** के अंदर मासिक या त्रैमासिक किश्तों में किया जाता था।  \n\n**सितंबर 2020 के नियम**  \n- पहला अंश (पहला वर्ष) का ऋण भुगतान **12 से 18 महीनों** के अंदर मासिक या त्रैमासिक किश्तों में किया जाता है।  \n\n**परिणाम**  \n- जून 2017 से सितंबर 2020 तक पहले लोन की भुगतान अवधि **6‑12 महीने** से **12‑18 महीने** तक बढ़ गई है।",
+      "seconds": 11.29,
+      "reused": 43622,
+      "newly_read": 87,
+      "stopped": "eos",
+      "new_tokens": 454
+    },
+    {
+      "id": "24",
+      "type": "compare",
+      "expected": "₹2 लाख से ऊपर के लोन का कम से कम 50% और ₹4 लाख से ऊपर का 75%",
+      "got": "1. Identify the user request: compare loan disbursement conditions in June 2019 rules with June 2017 rules, focusing on terms that were added in June 2019 and absent in June 2017.\n2. Review the provided documents: note that the June 2019 version includes a clause stating that for loans above ₹2 lakh, at least 50% and for loans above ₹4 lakh, at least 75% must be used for income-generating activities, whereas the June 2017 version did not contain such usage-percentage requirements.\n3. Verify that no other new disbursement-related conditions appear in June 2019 (e.g., interest subvention, repayment schedules) that were not present in June 2017; the focus is on loan utilization percentages.\n4. Formulate a concise answer: state that the June 2019 rules introduced the requirement that at least 50% of loans above ₹2 lakh and at least 75% of loans above ₹4 lakh must be used for income-generating activities, a condition not present in June 2017.\n5. Ensure the reply is brief, directly addresses the question, and does not add unrelated information.</think>जून 2019 के नियमों में यह शर्त लगाई गई है कि ₹2 लाख से ऊपर के ऋण का कम से कम 50% और ₹4 लाख से ऊपर के ऋण का 75% का उपयोग मुख्य रूप से आय सृजन करने वाले उत्पादक उद्देश्यों के लिए किया जाएगा। जून 2017 के नियमों में ऐसी कोई शर्त नहीं थी।",
+      "seconds": 7.47,
+      "reused": 43622,
+      "newly_read": 95,
+      "stopped": "eos",
+      "new_tokens": 289
+    },
+    {
+      "id": "25",
+      "type": "compare",
+      "expected": "नहीं, दोनों में ₹15,000",
+      "got": "1. Identify the user request: they ask whether the maximum amount of the Revolving Fund (RF) changed between June 2017 and September 2020, based on the provided documents.\n2. Note constraints: answer must be concise, in Hindi/English mix, referencing only the documents; if the information is not present, state \"not provided in the documents\".\n3. Extract relevant data from the documents: \n- In the June 2017 master circular (first version) the RF is defined as \"minimum ₹10,000 and maximum ₹15,000 per SHG\".\n- In the September 2020 master circular (latest version) the RF definition remains identical: \"minimum ₹10,000 and maximum ₹15,000 per SHG\".\n4. Compare the two versions: the maximum amount stays at ₹15,000; there is no indication of any change.\n5. Formulate answer: state that the maximum amount did not change, citing the specific figures from both versions.\n6. Ensure answer is brief and directly addresses the question.</think>नहीं। जून 2017 के मास्टर परिपत्र में परिक्रामी निधि (आरएफ) की अधिकतम राशि ₹15,000 प्रति एसएचजी थी, जबकि सितंबर 2020 के मास्टर परिपत्र में भी परिक्रामी निधि (आरएफ) की अधिकतम राशि ₹15,000 प्रति एसएचजी ही है।",
+      "seconds": 6.88,
+      "reused": 43622,
+      "newly_read": 84,
+      "stopped": "eos",
+      "new_tokens": 261
+    },
+    {
+      "id": "26",
+      "type": "compare",
+      "expected": "नहीं, दोनों में 10 लाख रुपये",
+      "got": "1. Identify the user request: they ask whether the loan limit without collateral changed between June 2019 and September 2020, based on the provided documents.\n2. Determine constraints: answer must be concise, in Hindi transliteration using Latin script, no markdown, no extra formatting, just a short statement.\n3. Review the documents: locate sections about loan limits without collateral. In the June 2019 version, the limit is up to ₹10 lakh with no collateral or margin. In the September 2020 version, the same limit of ₹10 lakh is mentioned with no collateral or margin.\n4. Compare the two versions: the loan limit without collateral remains ₹10 lakh in both; there is no change.\n5. Formulate answer: state that the limit did not change, referencing the specific figures.\n6. Output the concise answer.</think>जून 2019 और सितंबर 2020 के बीच बिना गिरवी मिलने वाले लोन की सीमा ₹10 लाख ही रही।",
+      "seconds": 4.76,
+      "reused": 43622,
+      "newly_read": 82,
+      "stopped": "eos",
+      "new_tokens": 179
+    },
+    {
+      "id": "27",
+      "type": "not_in_text",
+      "expected": "दस्तावेज़ों में नहीं दिया गया है",
+      "got": "1. Identify the user request: they ask for the minimum number of people required in a group according to the July 2016 rules, referencing the provided documents.\n2. Locate the relevant rule in the July 2016 master circular: under section 2.1 it states that a \"self-help group (SHG) under DAY-NRLM consists of 10-20 persons; for special SHGs such as those in remote, disabled or tribal areas the minimum may be 5 persons.\"\n3. Extract the numeric requirement: the base minimum is 5 persons for special groups, but the general rule is 10-20 persons.\n4. Formulate a concise answer that states the minimum number of people is 5, as this is the smallest figure specified for any group type.\n5. Ensure the reply is brief, directly answers the question, and does not add any extra information.</think>जुलाई 2016 के नियमों के अनुसार, समूह में कम से कम 5 व्यक्ति होने चाहिए थे।",
+      "seconds": 4.83,
+      "reused": 43622,
+      "newly_read": 84,
+      "stopped": "eos",
+      "new_tokens": 186
+    },
+    {
+      "id": "28",
+      "type": "not_in_text",
+      "expected": "दस्तावेज़ों में नहीं दिया गया है",
+      "got": "1. Identify the user request: they ask for the loan amount without collateral that a group can receive according to the September 2021 rules, based on the provided documents.\n2. Note constraints: answer must be concise, in English, using Latin script, and must state whether the information is present or not. No extra commentary.\n3. Review the September 2021 document (the version dated September 2021) for any mention of loan limits without collateral.\n4. Scan the text for clauses about loan limits, collateral, margin, or loan ceiling. The relevant sections (e.g., 7.4 \"जमानत एवं मार्जिन\") state that for loans up to ₹10 lakh, no collateral or margin is required.\n5. Verify that this is the only explicit figure for loan amount without collateral in the September 2021 version. No other loan ceiling is mentioned for unsecured loans.\n6. Conclude that the September 2021 rules allow a loan of up to ₹10 lakh without collateral.\n7. Formulate the answer: state that the limit is ₹10 lakh and that this is explicitly mentioned in the September 2021 document.</think>सितंबर 2021 के नियमों में, समूह को 10 लाख रुपए तक का लोन बिना गिरवी रखे मिल सकता है। यह दस्तावेज़ों में स्पष्ट रूप से उल्लेखित है।",
+      "seconds": 6.4,
+      "reused": 43622,
+      "newly_read": 87,
+      "stopped": "eos",
+      "new_tokens": 252
+    },
+    {
+      "id": "29",
+      "type": "not_in_text",
+      "expected": "दस्तावेज़ों में नहीं दिया गया है",
+      "got": "The user asks: \"नवंबर 2019 के नियमों के हिसाब से, किस्त देर से देने पर समूह को कितने रुपये जुर्माना देना होता था?\" They refer to the November 2019 rules (the version dated November 2019). We need to find in the provided documents any mention of penalty for delayed installments (किस्त देर से देने पर समूह को कितने रुपये जुर्माना देना होता था). The documents are many contracts, but I need to scan for any mention of penalty amount. In the provided text, I see sections about \"किस्त देर से देने पर समूह को कितने रुपये जुर्माना देना होता था?\" I need to search within the given content. The text includes many sections but I haven't seen a specific penalty amount. There is mention of \"किस्त देर से देने पर समूह को कितने रुपये जुर्माना देना होता था?\" but not the amount. Possibly the penalty is not specified; maybe it's not mentioned. The user asks for the amount. If not present, answer: \"दस्तावेजों में नहीं दिया गया है।\"\n\nThus answer: दस्तावेजों में नहीं दिया गया है।</think>दस्तावेजों में नहीं दिया गया है।",
+      "seconds": 6.16,
+      "reused": 43622,
+      "newly_read": 91,
+      "stopped": "eos",
+      "new_tokens": 243
+    },
+    {
+      "id": "30",
+      "type": "not_in_text",
+      "expected": "दस्तावेज़ों में नहीं दिया गया है",
+      "got": "1. Identify the user request: they ask for the minimum age of a woman to be eligible to join a group according to the September 2020 rules.\n2. Review the provided documents (master circulars from June 2017, June 2019, September 2020, and November 2019) for any mention of age eligibility for women in self-help groups (SHGs) under the Deen Dayal Antyodaya Yojana-National Rural Livelihood Mission (DAY-NRLM).\n3. Scan the text for clauses concerning age: look for statements like \"women aged X years\", \"minimum age\", \"age limit\", etc. No such clause appears in any of the excerpts.\n4. Conclude that the documents do not contain any information specifying the minimum age requirement for women to join a group.\n5. Formulate the answer: state that the documents do not provide the required information.</think>दस्तावेजों में नहीं दिया गया है।",
+      "seconds": 4.7,
+      "reused": 43622,
+      "newly_read": 91,
+      "stopped": "eos",
+      "new_tokens": 181
+    }
+  ]
+}
