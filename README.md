@@ -1,6 +1,6 @@
-# Hindi rules assistant
+# Hindi rules book assistant using EKA-1
 
-Can a laptop answer questions about long Hindi government rules, offline, without giving outdated answers?
+
 
 This project tests EKA-1 (Soket AI) on four versions of the same RBI circular about loans to women's self-help groups. The versions are nearly identical, but some rules change. For example, the time to repay a first loan:
 
