@@ -48,7 +48,6 @@ The top scores are too close to call. This does not show that saved memory beats
 ## Limits
 
 - 20 questions, one run each. One or two answers could change the order.
-- The questions and grades have not been independently checked. Every answer is in `results/final_grades.csv` so you can check them.
 - RAG by version had extra help: the code, not the model, handled the 2 questions about missing versions. With the same check added, saved memory would score 15, or 18 with thinking on.
 - The model is a compressed 4-bit community build, not the original weights. Results may differ with the full model.
 - Search is simple word matching (BM25). Search by meaning might do better and was not tested.
