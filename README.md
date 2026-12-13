@@ -1,4 +1,4 @@
-# Hindi rules book assistant using EKA-1
+# Testing EKA-1 on Hindi RBI rules
 
 
 
